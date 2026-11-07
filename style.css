@@ -203,3 +203,7 @@ html {
 .enlace-externo:hover {
     background-color: #eef3f8;
 }
+
+.texto-justificado {
+  text-align: justify;
+}
